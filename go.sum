@@ -33,6 +33,8 @@ github.com/google/pprof v0.0.0-20261211224611-a146631e369a h1:706RKqs4Z57b82IJyi
 github.com/google/pprof v0.0.0-20261211224611-a146631e369a/go.mod h1:yUo1AMMpsPIDFGuwDK8nLcf8+vvAd5l2O6JDZ6hpwrM=
 github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b h1:G+b90VS1nyca4ZPJMNtUHO9VEue9bFx0pa90Diwj8Ac=
 github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b/go.mod h1:yUo1AMMpsPIDFGuwDK8nLcf8+vvAd5l2O6JDZ6hpwrM=
+github.com/google/pprof v0.0.0-20261226191747-6a9d7e0fa8d5 h1:H/7yTBv9u9yXTIXZtqcr7PQyur8CNTHC5iNILzMpK80=
+github.com/google/pprof v0.0.0-20261226191747-6a9d7e0fa8d5/go.mod h1:yUo1AMMpsPIDFGuwDK8nLcf8+vvAd5l2O6JDZ6hpwrM=
 github.com/kr/pretty v0.2.1/go.mod h1:ipq/a2n7PKx3OHsz4KJII5eveXtPO4qwEXGdVfWzfnI=
 github.com/kr/pretty v0.3.1 h1:flRD4NNwYAUpkphVc1HcthR4KEIFJ65n8Mw5qdRn3LE=
 github.com/kr/pretty v0.3.1/go.mod h1:hoEshYVHaxMs3cyo3Yncou5ZscifuDolrwPKZanG3xk=
@@ -93,6 +95,8 @@ github.com/onsi/ginkgo/v2 v2.38.0 h1:kKIXBVu8Leer+emS1ibLtG1oF3Pk4fRRwOpcoBy1vPc
 github.com/onsi/ginkgo/v2 v2.38.0/go.mod h1:g2QOFkfSCmiM4V6Vid5+ncrIvGhyeiyFwAM7bCwzAJg=
 github.com/onsi/ginkgo/v2 v2.40.1 h1:nrCRUsza79pS1jLQMXcwPNrJuRx6rmX0YD+wDdtaR8w=
 github.com/onsi/ginkgo/v2 v2.40.1/go.mod h1:DT/+EFpB5qnMjbiNcNlC3JmV9eyevTF2S54dNGLOaAQ=
+github.com/onsi/ginkgo/v2 v2.41.1 h1:CQ8o/1LVTyrN8IR4ZZs3+vuRZjRIwUoDClSzIsiTyPM=
+github.com/onsi/ginkgo/v2 v2.41.1/go.mod h1:BZCWBtZw35HjZ8vMFBJt39PgJuI5x/iPswEOAml7B8c=
 github.com/onsi/gomega v1.38.0 h1:c/WX+w8SLAinvuKKQFh77WEucCnPk4j2OTUr7lt7BeY=
 github.com/onsi/gomega v1.38.0/go.mod h1:OcXcwId0b9QsE7Y49u+BTrL4IdKOBOKnD6VQNTJEB6o=
 github.com/onsi/gomega v1.38.2 h1:eZCjf2xjZAqe+LeWvKb5weQ+NcPwX84kqJ0cZNxok2A=
@@ -121,6 +125,8 @@ github.com/onsi/gomega v1.45.1 h1:/VbvP84Fii8RKJNVYS2fvwNj+Wkm98NSHO3TzIgArZ0=
 github.com/onsi/gomega v1.45.1/go.mod h1:1AlNjg7LlWHAPZ1sb4dQZajlE80od5Z2gJzxToZVsxk=
 github.com/onsi/gomega v1.47.3 h1:hYPIObUZlPhaLLx0JQ/pabQRleDpwFv3UDeoggO3AUU=
 github.com/onsi/gomega v1.47.3/go.mod h1:1AlNjg7LlWHAPZ1sb4dQZajlE80od5Z2gJzxToZVsxk=
+github.com/onsi/gomega v1.47.7 h1:HjApQ2wH9E41av2yTb0EHern7pXjRtAWPCmp7Psrn7E=
+github.com/onsi/gomega v1.47.7/go.mod h1:4Obpi9NPz1QxHveHaY8+wUxW+5An5lgbxY7TVkGbiMY=
 github.com/pkg/diff v0.0.0-20210226163009-20ebb0f2a09e/go.mod h1:pJLUxLENpZxwdsKMEsNbx1VGcRFpLqf3715MtcvvzbA=
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
